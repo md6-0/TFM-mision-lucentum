@@ -1,0 +1,11 @@
+{
+  "name": "tfm-mision-lucentum",
+  "private": true,
+  "description": "Misión Lucentum: juego para aprender a programar en TypeScript controlando un rover en Marte",
+  "scripts": {
+    "test": "node tests/test-misiones.js"
+  },
+  "devDependencies": {
+    "typescript": "5.4.5"
+  }
+}
