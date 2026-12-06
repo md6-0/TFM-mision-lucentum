@@ -66,4 +66,4 @@ Prototipo terminado, pendiente de probar con alumnado en las prácticas del más
 El archivo `index.html` incluye:
 
 - [TypeScript](https://github.com/microsoft/TypeScript) 5.4.5, de Microsoft, bajo licencia Apache 2.0.
-- Las fuentes [VT323](https://fonts.google.com/specimen/VT323), [IBM Plex Sans](https://github.com/IBM/plex) e [IBM Plex Mono](https://github.com/IBM/plex), bajo licencia SIL Open Font License 1.1.
+- Las fuentes [Barlow](https://github.com/jpt/barlow) y [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), bajo licencia SIL Open Font License 1.1.
